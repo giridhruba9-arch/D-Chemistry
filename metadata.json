@@ -1,0 +1,6 @@
+{
+  "name": "D Chemistry",
+  "description": "Interactive chemistry learning platform with 3D atom visualizer, equation balancer, and practice workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
